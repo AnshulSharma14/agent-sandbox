@@ -8,3 +8,4 @@
 ## Results
 | Date | What | Result | Notes |
 |---|---|---|---|
+| 2026-12-11 | Docker: create to first result | 0.39 s | python:3.12-slim, image already cached, second run |
